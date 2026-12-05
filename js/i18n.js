@@ -17,13 +17,14 @@ window.DRG_I18N = {
   "ca": "Ampolles Dr. Grandel · informació professional"
  },
  "ca": {
+  "amp.footer.seo1": "Més de Dr. Grandel per a professionals:",
   "@aria:amp.top.1": "Dr. Grandel · Ampolles",
   "amp.top.3": "Ampolles",
   "amp.top.4": "Què és",
   "amp.top.6": "La línia",
   "amp.top.8": "Suport",
   "amp.top.9": "Contacta",
-  "amp.inicio.10": "Per a professionals de l'estètica",
+  "amp.inicio.10": "Dr. Grandel · Per a professionals de l'estètica",
   "amp.inicio.11": "Ampoule Selection. &nbsp;L'ampolla que es <em>prescriu</em> com a tractament.",
   "amp.inicio.12": "Dr. Grandel va llançar la primera ampolla cosmètica el 1957. Avui són setze fórmules per obrir davant de la clienta a la cabina i endur-se a casa en cures d'una a quatre setmanes. Tu diagnostiques, tu obres la seva ampolla, tu prescrius la cura. I la teva clienta torna.",
   "amp.inicio.13": "Vull treballar les ampolles",
@@ -278,6 +279,7 @@ window.DRG_I18N = {
   "amp.footer.308": "Escriu-nos a Instagram"
  },
  "eu": {
+  "amp.footer.seo1": "Dr. Grandel gehiago profesionalentzat:",
   "@aria:amp.top.1": "Dr. Grandel · Anpoilak",
   "amp.top.3": "Anpoilak",
   "amp.top.4": "Zer da",
@@ -286,7 +288,7 @@ window.DRG_I18N = {
   "amp.top.7": "Marka",
   "amp.top.8": "Laguntza",
   "amp.top.9": "Kontaktua",
-  "amp.inicio.10": "Estetikako profesionalentzat",
+  "amp.inicio.10": "Dr. Grandel · Estetikako profesionalentzat",
   "amp.inicio.11": "Ampoule Selection. &nbsp;Tratamendu gisa <em>errezetatzen</em> den anpoila.",
   "amp.inicio.12": "Dr. Grandel-ek lehen anpoila kosmetikoa 1957an atera zuen. Gaur egun hamasei formula dira, kabinan bezeroaren aurrean irekitzeko eta etxera eramateko astebetetik lau astera bitarteko kuretan. Zuk diagnostikatzen duzu, zuk irekitzen duzu bere anpoila, zuk errezetatzen duzu kura. Eta zure bezeroa itzuli egiten da.",
   "amp.inicio.13": "Anpoilekin lan egin nahi dut",
@@ -573,6 +575,7 @@ window.DRG_I18N = {
     $$("[data-i18n-"+a[0]+"]").forEach(function(el){ ORIG_ATTR[a[0]+":"+el.getAttribute("data-i18n-"+a[0])] = el.getAttribute(a[1]); });
   });
   var META = document.querySelector('meta[name="description"]');
+  var CANON = document.querySelector('link[rel="canonical"]'), CANON_BASE = CANON ? CANON.getAttribute("href").split("?")[0] : "";
   var ORIG_TITLE = document.title, ORIG_DESC = META ? META.getAttribute("content") : "";
   var LINKS = $$("a[href]").map(function(a){ return {el:a, href:a.getAttribute("href")}; });
 
@@ -604,6 +607,7 @@ window.DRG_I18N = {
   function apply(l){
     if (LANGS.indexOf(l) < 0) l = "es";
     html.lang = l;
+    if (CANON) CANON.setAttribute("href", CANON_BASE + (l === "es" ? "" : "?lang=" + l));
     $$("[data-i18n]").forEach(function(el){
       var k = el.getAttribute("data-i18n"), v = tr(l, k);
       el.innerHTML = v != null ? v : ORIG[k];

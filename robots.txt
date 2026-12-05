@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ampoules.dr-grandel.es/sitemap.xml
