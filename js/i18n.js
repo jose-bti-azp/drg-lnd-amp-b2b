@@ -271,12 +271,12 @@ window.DRG_I18N = {
   "amp.contacto.291": "<b>Jose Antonio</b><span>Dr. Grandel Espanya</span>",
   "amp.contacto.293": "Truca",
   "amp.contacto.294": "Correu",
-  "amp.footer.300": "Timeless per a professionals",
   "amp.footer.301": "Avís legal i privacitat",
   "@aria:amp.footer.302": "Escriu per WhatsApp",
   "@aria:amp.footer.304": "Tanca",
   "amp.footer.307": "Tens dubtes? Escriu-nos per Instagram: entra al nostre perfil i prem el botó de missatge.",
-  "amp.footer.308": "Escriu-nos a Instagram"
+  "amp.footer.308": "Escriu-nos a Instagram",
+  "@aria:amp.footer.309": "Dr. Grandel per a professionals"
  },
  "eu": {
   "amp.footer.seo1": "Dr. Grandel gehiago profesionalentzat:",
@@ -547,13 +547,13 @@ window.DRG_I18N = {
   "amp.contacto.291": "<b>Jose Antonio</b><span>Dr. Grandel Espainia</span>",
   "amp.contacto.293": "Deitu",
   "amp.contacto.294": "E-posta",
-  "amp.footer.300": "Timeless profesionalentzat",
   "amp.footer.301": "Lege-oharra eta pribatutasuna",
   "@aria:amp.footer.302": "Idatzi WhatsApp bidez",
   "@aria:amp.footer.303": "Dr. Grandel Instagramen",
   "@aria:amp.footer.304": "Itxi",
   "amp.footer.307": "Zalantzarik? Idatzi iezaguzu Instagram bidez: sartu gure profilean eta sakatu mezu-botoia.",
-  "amp.footer.308": "Idatzi iezaguzu Instagramen"
+  "amp.footer.308": "Idatzi iezaguzu Instagramen",
+  "@aria:amp.footer.309": "Dr. Grandel profesionalentzat"
  }
 };
 
