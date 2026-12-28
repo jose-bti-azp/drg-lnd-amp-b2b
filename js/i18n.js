@@ -11,7 +11,7 @@ window.DRG_I18N = {
   }
  },
  "wa": {
-  "ca": "Hola Jose Antonio, sóc professional de l'estètica i m'interessa treballar les ampolles de Dr. Grandel."
+  "ca": "Hola Jose Antonio, soc professional de l'estètica i m'interessa treballar les ampolles de Dr. Grandel."
  },
  "mail": {
   "ca": "Ampolles Dr. Grandel · informació professional"
@@ -41,7 +41,7 @@ window.DRG_I18N = {
   "amp.ampollas.26": "Pèrdua de fermesa",
   "amp.ampollas.27": "Contour Lift tensa el mateix dia; Collagen Boost construeix a mitjà termini.",
   "amp.ampollas.28": "Manca de llum",
-  "amp.ampollas.29": "Vitamin Glow i Cell Repair retornen el to a la tez apagada.",
+  "amp.ampollas.29": "Vitamin Glow i Cell Repair retornen el to a la pell apagada.",
   "amp.ampollas.30": "Porus i textura",
   "amp.ampollas.31": "Beauty Flash i Retinol afinen la superfície i unifiquen el to.",
   "amp.ampollas.32": "Pell reactiva",
@@ -136,7 +136,7 @@ window.DRG_I18N = {
   "amp.excellence.135": "Hyaluron porta a Hyaluron Advanced+; Retinol i Collagen Boost porten a Epigen Advanced+. I les dues Advanced+ s'alternen: una treballa l'aigua i l'altra la renovació.",
   "amp.prescripcion.136": "Com es prescriu",
   "amp.prescripcion.137": "No és un caprici: <em>és una cura</em>",
-  "amp.prescripcion.138": "L'ampolla és el producte més fàcil de vendre del catàleg i el que pitjor es prescriu. Qui espera un canvi de fons amb una sola capsa es decep. Dir la pauta en veu alta no encareix la venda: l'ordena.",
+  "amp.prescripcion.138": "L'ampolla és el producte més fàcil de vendre del catàleg i el que es prescriu pitjor. Qui espera un canvi de fons amb una sola capsa es decep. Dir la pauta en veu alta no encareix la venda: l'ordena.",
   "amp.prescripcion.139": "setmana · 1 estoig",
   "amp.prescripcion.140": "Un esdeveniment, un rescat o provar l'ampolla.",
   "amp.prescripcion.141": "setmanes · 2 estoigs",
@@ -260,9 +260,9 @@ window.DRG_I18N = {
   "amp.espana.279": "Dr. Grandel a Espanya",
   "amp.espana.280": "Una empresa familiar, <em>com la casa que representa</em>",
   "amp.espana.281": "Jose Antonio i la seva família representen Dr. Grandel a Espanya. No ho fan des d'una oficina: fa trenta anys que lideren l'estètica a Barcelona amb Dr. Grandel a les seves pròpies cabines, avui en cinc centres propis.",
-  "amp.espana.282": "Cada protocol que et proposem l'hem aplicat abans, cada dia, amb les nostres clientes. Sabem què funciona a la cabina i què fa que una clienta torni, perquè és el que hem viscut durant tres dècades.",
+  "amp.espana.282": "Cada protocol que et proposem l'hem aplicat abans, cada dia, amb els nostres clients. Sabem què funciona a la cabina i què fa que un client torni, perquè és el que hem viscut durant tres dècades.",
   "amp.espana.283": "D'una família que fa estètica, als professionals que la fan.",
-  "amp.espana.284": "clientes i clients han gaudit de Dr. Grandel",
+  "amp.espana.284": "clients han gaudit de Dr. Grandel",
   "amp.espana.285": "<b>30</b><span>anys a l'estètica de Barcelona</span>",
   "amp.espana.286": "<b>5</b><span>centres propis</span>",
   "amp.contacto.288": "Parlem",
